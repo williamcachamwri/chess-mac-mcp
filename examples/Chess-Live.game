@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Black</key>
+	<string>Apple Sjeng</string>
+	<key>BlackType</key>
+	<string>program</string>
+	<key>City</key>
+	<string>?</string>
+	<key>Country</key>
+	<string>?</string>
+	<key>Event</key>
+	<string>Trò chơi Ngẫu nhiên</string>
+	<key>Holding</key>
+	<string>[] []</string>
+	<key>MBCAlternateVoice</key>
+	<string>com.apple.speech.synthesis.voice.Victoria</string>
+	<key>MBCBoardAngle</key>
+	<integer>60</integer>
+	<key>MBCBoardSpin</key>
+	<integer>180</integer>
+	<key>MBCBoardStyle</key>
+	<string>Wood</string>
+	<key>MBCPieceStyle</key>
+	<string>Wood</string>
+	<key>MBCSearchTime</key>
+	<integer>5</integer>
+	<key>MBCShowGameLog</key>
+	<true/>
+	<key>MBCSpeakHumanMoves</key>
+	<false/>
+	<key>MBCSpeakMoves</key>
+	<false/>
+	<key>Moves</key>
+	<string>e2e4
+g8f6
+e4e5
+f6d5
+d2d4
+d7d6
+</string>
+	<key>Position</key>
+	<string>rnbqkb1r/ppp1pppp/3p4/3nP3/3P4/8/PPP2PPP/RNBQKBNR w KQkq - 0 4</string>
+	<key>Result</key>
+	<string>*</string>
+	<key>StartDate</key>
+	<string>2026.12.18</string>
+	<key>StartTime</key>
+	<string>22:00:59</string>
+	<key>Variant</key>
+	<string>normal</string>
+	<key>White</key>
+	<string>Stockfish 19</string>
+	<key>WhiteType</key>
+	<string>human</string>
+</dict>
+</plist>

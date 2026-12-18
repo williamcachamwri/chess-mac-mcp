@@ -1,0 +1,9 @@
+[Event "Stockfish vs Apple Chess"]
+[Site "macOS"]
+[Date "2026.12.18"]
+[Round "?"]
+[White "Apple Sjeng"]
+[Black "Stockfish 19"]
+[Result "0-1"]
+
+1. e4 e5 2. Nc3 Nc6 3. Nf3 Nf6 4. Bb5 Nd4 5. O-O c6 6. Bd3 Nxf3+ 7. Qxf3 d6 8. Be2 g6 9. d3 Nh5 10. Bd2 Bg7 11. a4 a5 12. Rfb1 O-O 13. g4 Nf4 14. Bxf4 exf4 15. Qxf4 f5 16. exf5 gxf5 17. g5 h6 18. g6 Qg5+ 19. Qxg5 hxg5 20. Nd1 d5 21. Bh5 Be5 22. h4 g4 23. Ne3 Kg7 24. d4 Bxd4 25. Nf1 Kh6 26. Ng3 f4 27. Ne2 Bg7 28. Bxg4 Bxg4 29. Nc1 Bd1 30. c3 Bc2 31. Ne2 Bxb1 32. Rxb1 Rae8 33. Kf1 f3 34. Ng3 Kxg6 35. Ra1 Be5 36. Rd1 Bxg3 37. fxg3 Kh5 38. Rd2 Re4 39. Kf2 Kg4 40. b3 Rfe8 41. Rd4 Rxd4 42. cxd4 Re2+ 43. Kf1 Kxg3 44. h5 Re8 45. h6 f2 46. h7 Re1# 0-1

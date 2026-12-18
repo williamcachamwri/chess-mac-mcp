@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Black</key>
+	<string>Apple Sjeng</string>
+	<key>BlackType</key>
+	<string>human</string>
+	<key>Holding</key>
+	<string>[] []</string>
+	<key>MBCBoardAngle</key>
+	<integer>60</integer>
+	<key>MBCBoardSpin</key>
+	<integer>180</integer>
+	<key>MBCSearchTime</key>
+	<integer>5</integer>
+	<key>MBCShowGameLog</key>
+	<true/>
+	<key>MBCSpeakHumanMoves</key>
+	<false/>
+	<key>MBCSpeakMoves</key>
+	<false/>
+	<key>Moves</key>
+	<string>e2e4
+e7e5
+g1f3
+b8c6
+f1c4
+g8f6
+d2d3
+f8c5
+e1g1
+e8g8
+c2c3
+c5e7
+f1e1
+d7d6
+c4b3
+c8g4
+h2h3
+g4d7
+d3d4
+a7a6
+b3c2
+e5d4
+c3d4
+c6b4
+c2b3
+d7b5
+e1e3
+c7c5
+a2a3
+c5d4
+f3d4
+b4c6
+d4f5
+c6e5
+e3g3
+e5g6
+b1c3
+b5c6
+c1g5
+c6e4
+f5e7
+g6e7
+g5f6
+e4g6
+f6e7
+d8e7
+c3d5
+e7h4
+a1c1
+a8c8
+c1c8
+f8c8
+g3e3
+g8f8
+d5e7
+h4e7
+e3e7
+f8e7
+d1d5
+c8c6
+f2f4
+f7f5
+d5g8
+c6c1
+g1h2
+e7d7
+b3e6
+d7e7
+e6d5
+c1c7
+g8g7
+e7d8
+g7f6
+d8e8
+f6h8
+e8d7
+h8g7
+d7d8
+g7f6
+d8e8
+f6d6
+c7d7
+d6b8
+e8e7
+d5b7
+a6a5
+b7c6
+d7d3
+b8e5
+e7d8
+e5a5
+d8e7
+a5e5
+e7d8
+c6a4
+d3a3
+b2a3
+d8c8
+e5e7
+g6e8
+a4e8
+h7h6
+e8c6
+h6h5
+e7b7
+c8d8
+b7d7
+</string>
+	<key>Position</key>
+	<string>3k4/3Q4/2B5/5p1p/5P2/P6P/6PK/8 b - - 3 54</string>
+	<key>Result</key>
+	<string>1-0</string>
+	<key>Variant</key>
+	<string>normal</string>
+	<key>White</key>
+	<string>Stockfish 19</string>
+	<key>WhiteType</key>
+	<string>human</string>
+</dict>
+</plist>

@@ -1,0 +1,9 @@
+[Event "Stockfish vs Apple Chess"]
+[Site "macOS"]
+[Date "2026.12.18"]
+[Round "?"]
+[White "Stockfish 19"]
+[Black "Apple Sjeng"]
+[Result "*"]
+
+1. e4 Nf6 2. e5 Nd5 3. d4 d6 *
